@@ -1,6 +1,6 @@
 {
-  "last_bar": "2026-12-05",
-  "updated_at": "2026-12-05T00:11:33.181547+00:00",
+  "last_bar": "2026-12-06",
+  "updated_at": "2026-12-06T00:11:54.886212+00:00",
   "strategies": {
     "long_only": {
       "mode": "long_only",
@@ -10,7 +10,7 @@
       "entry_price": null,
       "action_today": "FLAT \u2014 no signal",
       "actionable": false,
-      "slope_pct": 0.0628
+      "slope_pct": 0.0874
     },
     "long_short": {
       "mode": "long_short",
@@ -18,9 +18,9 @@
       "position": "SHORT",
       "entry_date": "2026-12-05",
       "entry_price": 44661.37,
-      "action_today": "ENTER SHORT NOW @ ~$44,661",
-      "actionable": true,
-      "slope_pct": 0.0628
+      "action_today": "HOLD SHORT since 2026-12-05 (raw +3.4%, +10.1% @3x)",
+      "actionable": false,
+      "slope_pct": 0.0874
     }
   }
 }

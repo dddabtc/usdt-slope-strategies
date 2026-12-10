@@ -717,17 +717,17 @@
     "side": "SHORT",
     "entry_signal_date": "2026-12-05",
     "buy_date": "2026-12-05",
-    "exit_signal_date": "",
-    "sell_date": "",
+    "exit_signal_date": "2026-12-10",
+    "sell_date": "2026-12-10",
     "buy_price": 45365.09,
-    "sell_price": null,
-    "raw_return_pct": null,
-    "return_pct": null,
-    "hold_days": 4,
-    "exit_reason": "open",
-    "status": "OPEN",
+    "sell_price": 50169.3,
+    "raw_return_pct": 10.59,
+    "return_pct": -32.07,
+    "hold_days": 5,
+    "exit_reason": "slope_positive",
+    "status": "CLOSED",
     "execution_delay_frac": 0.0,
     "execution_lag_bars": null,
-    "capital_after": null
+    "capital_after": 318270.08
   }
 ]

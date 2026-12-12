@@ -720,14 +720,14 @@
     "exit_signal_date": "2026-12-10",
     "sell_date": "2026-12-10",
     "buy_price": 45365.09,
-    "sell_price": 50169.3,
-    "raw_return_pct": 10.59,
-    "return_pct": -32.07,
+    "sell_price": 50425.16,
+    "raw_return_pct": 11.15,
+    "return_pct": -33.76,
     "hold_days": 5,
     "exit_reason": "slope_positive",
     "status": "CLOSED",
     "execution_delay_frac": 0.0,
     "execution_lag_bars": null,
-    "capital_after": 318270.08
+    "capital_after": 310342.62
   }
 ]
